@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html>
+
 <head>
    <meta charset="UTF-8">
    <title>ducksite.photo</title>
@@ -10,41 +11,59 @@
          color: whitesmoke;
          text-align: center;
       }
+
       body {
          background-color: rgb(95, 132, 255);
          font-family: Calibri;
          font-size: 150%;
       }
+
       h2 {
          color: gold;
          text-align: center;
       }
+
       h4 {
          color: orange;
          text-align: center;
       }
+
+      .ducks {
+         text-align: center;
+      }
+      .ducks img {
+         width: 200px;
+         height: 200px;
+         object-fit: cover;
+      }
+
    </style>
 </head>
 
 <body>
-<h2>
-   <img src="ducksiteright.png" width="40" height="40"style="vertical-align: middle;">
-   ducksite.photo
-   <img src="ducksiteright.png" width="40" height="40"style="vertical-align: middle; transform: scaleX(-1) ">
-</h2>
-<hr>
-<h4>How ducksite.photo works:</h4>
-<pre>
+   <h2>
+      <img src="ducksiteright.png" width="40" height="40" style="vertical-align: middle;">
+      ducksite.photo
+      <img src="ducksiteright.png" width="40" height="40" style="vertical-align: middle; transform: scaleX(-1) ">
+   </h2>
+   <hr>
+   <h4>How ducksite.photo works:</h4>
+   <pre>
 This is a silly website for duck lovers where anyone can send me an image of a duck,
 and I'll add it here! That's pretty much all there is to it. Enjoy the ducks!
 
 Email me a name for credit and a duck image so I can add it to this site: <a href="https://mail.google.com/mail/?view=cm&fs=1&to=ducksitephoto@gmail.com" target="_blank"
    rel="noopener noreferrer">ducksitephoto@gmail.com</a>
-</pre>
-<hr>
-<h4>Ducks collected: 3</h4>
-<img title="Submitted by: Giovanna" src="2ducks.jpg" alt="duck3" width=200 height=200>
-<img title="Submitted by: Craig" src="duck_C.jpg" alt="duck2" width=200 height=200>
-<img title="Submitted by: Trace" src="duck.jpg" alt="duck1" width=200 height=200>
+   </pre>
+   <hr>
+   
+   <h4>Ducks collected: 3</h4>
+
+   <div class = "ducks">
+      <img title="Submitted by: Giovanna" src="2ducks.jpg" alt="duck3">
+      <img title="Submitted by: Craig" src="duck_C.jpg" alt="duck2">
+      <img title="Submitted by: Trace" src="duck.jpg" alt="duck1">
+   </div>
 </body>
+
 </html>
